@@ -9,6 +9,9 @@
 * emacs
 * emacs-mozc
 * fonts-takao
+  * emacsではサイズを12にしないと日本語はASCIIの倍サイズにならない
+* gnome-tweak-tools
+  * [Windows]-[Window Focus]をSloppyに
 
 ## トラブル
 
