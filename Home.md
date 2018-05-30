@@ -1,1 +1,1 @@
-* [ubuntu-18.04](../ubuntu18.04)
+* [ubuntu-18.04](ubuntu18.04)
